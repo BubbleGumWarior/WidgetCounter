@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T10:56:31+00:00",
+  "title": "Design System: Widget Counter",
+  "extensions": {
+    "colorMeta": {
+      "swatch-terracotta": {
+        "role": "secondary",
+        "displayName": "Terracotta",
+        "canonical": "#B84A33",
+        "tonalRamp": [
+          "oklch(15% 0.053 33)",
+          "oklch(26% 0.080 33)",
+          "oklch(38% 0.107 33)",
+          "oklch(49% 0.134 33)",
+          "oklch(61% 0.135 33)",
+          "oklch(72% 0.108 33)",
+          "oklch(84% 0.081 33)",
+          "oklch(95% 0.054 33)"
+        ]
+      },
+      "swatch-sea-glass": {
+        "role": "secondary",
+        "displayName": "Sea Glass",
+        "canonical": "#46777A",
+        "tonalRamp": [
+          "oklch(15% 0.020 201)",
+          "oklch(26% 0.030 201)",
+          "oklch(38% 0.040 201)",
+          "oklch(49% 0.050 201)",
+          "oklch(61% 0.047 201)",
+          "oklch(72% 0.037 201)",
+          "oklch(84% 0.028 201)",
+          "oklch(95% 0.018 201)"
+        ]
+      },
+      "swatch-marigold": {
+        "role": "secondary",
+        "displayName": "Marigold",
+        "canonical": "#F2A03D",
+        "tonalRamp": [
+          "oklch(15% 0.037 67)",
+          "oklch(26% 0.037 67)",
+          "oklch(38% 0.055 67)",
+          "oklch(49% 0.081 67)",
+          "oklch(61% 0.108 67)",
+          "oklch(72% 0.135 67)",
+          "oklch(84% 0.131 67)",
+          "oklch(95% 0.105 67)"
+        ]
+      },
+      "swatch-fern": {
+        "role": "secondary",
+        "displayName": "Fern",
+        "canonical": "#4F772D",
+        "tonalRamp": [
+          "oklch(15% 0.046 133)",
+          "oklch(26% 0.066 133)",
+          "oklch(38% 0.087 133)",
+          "oklch(49% 0.108 133)",
+          "oklch(61% 0.098 133)",
+          "oklch(72% 0.077 133)",
+          "oklch(84% 0.056 133)",
+          "oklch(95% 0.036 133)"
+        ]
+      },
+      "swatch-harbour": {
+        "role": "secondary",
+        "displayName": "Harbour",
+        "canonical": "#2F6690",
+        "tonalRamp": [
+          "oklch(15% 0.040 244)",
+          "oklch(26% 0.057 244)",
+          "oklch(38% 0.073 244)",
+          "oklch(49% 0.089 244)",
+          "oklch(61% 0.073 244)",
+          "oklch(72% 0.056 244)",
+          "oklch(84% 0.040 244)",
+          "oklch(95% 0.024 244)"
+        ]
+      },
+      "swatch-plum": {
+        "role": "secondary",
+        "displayName": "Plum",
+        "canonical": "#7B4B94",
+        "tonalRamp": [
+          "oklch(15% 0.054 313)",
+          "oklch(26% 0.077 313)",
+          "oklch(38% 0.099 313)",
+          "oklch(49% 0.122 313)",
+          "oklch(61% 0.102 313)",
+          "oklch(72% 0.079 313)",
+          "oklch(84% 0.057 313)",
+          "oklch(95% 0.034 313)"
+        ]
+      },
+      "swatch-rosehip": {
+        "role": "secondary",
+        "displayName": "Rosehip",
+        "canonical": "#B54A6E",
+        "tonalRamp": [
+          "oklch(15% 0.049 2)",
+          "oklch(26% 0.075 2)",
+          "oklch(38% 0.102 2)",
+          "oklch(49% 0.128 2)",
+          "oklch(61% 0.132 2)",
+          "oklch(72% 0.106 2)",
+          "oklch(84% 0.080 2)",
+          "oklch(95% 0.054 2)"
+        ]
+      },
+      "swatch-sand": {
+        "role": "secondary",
+        "displayName": "Sand",
+        "canonical": "#E3D5B8",
+        "tonalRamp": [
+          "oklch(15% 0.010 85)",
+          "oklch(26% 0.010 85)",
+          "oklch(38% 0.010 85)",
+          "oklch(49% 0.016 85)",
+          "oklch(61% 0.024 85)",
+          "oklch(72% 0.031 85)",
+          "oklch(84% 0.039 85)",
+          "oklch(95% 0.037 85)"
+        ]
+      },
+      "swatch-ink": {
+        "role": "secondary",
+        "displayName": "Ink (swatch)",
+        "canonical": "#2D3142",
+        "tonalRamp": [
+          "oklch(15% 0.023 274)",
+          "oklch(26% 0.028 274)",
+          "oklch(38% 0.028 274)",
+          "oklch(49% 0.022 274)",
+          "oklch(61% 0.017 274)",
+          "oklch(72% 0.011 274)",
+          "oklch(84% 0.008 274)",
+          "oklch(95% 0.008 274)"
+        ]
+      },
+      "on-swatch-light": {
+        "role": "neutral",
+        "displayName": "On-Swatch White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(26% 0.000 90)",
+          "oklch(38% 0.000 90)",
+          "oklch(49% 0.000 90)",
+          "oklch(61% 0.000 90)",
+          "oklch(72% 0.000 90)",
+          "oklch(84% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "on-swatch-ink": {
+        "role": "neutral",
+        "displayName": "On-Swatch Ink",
+        "canonical": "#2D3142",
+        "tonalRamp": [
+          "oklch(15% 0.023 274)",
+          "oklch(26% 0.028 274)",
+          "oklch(38% 0.028 274)",
+          "oklch(49% 0.022 274)",
+          "oklch(61% 0.017 274)",
+          "oklch(72% 0.011 274)",
+          "oklch(84% 0.008 274)",
+          "oklch(95% 0.008 274)"
+        ]
+      },
+      "paper-day": {
+        "role": "neutral",
+        "displayName": "Paper (day)",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(26% 0.000 90)",
+          "oklch(38% 0.000 90)",
+          "oklch(49% 0.000 90)",
+          "oklch(61% 0.000 90)",
+          "oklch(72% 0.000 90)",
+          "oklch(84% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "paper-night": {
+        "role": "neutral",
+        "displayName": "Paper (night)",
+        "canonical": "#1E1F24",
+        "tonalRamp": [
+          "oklch(15% 0.010 277)",
+          "oklch(26% 0.010 277)",
+          "oklch(38% 0.010 277)",
+          "oklch(49% 0.010 277)",
+          "oklch(61% 0.010 277)",
+          "oklch(72% 0.010 277)",
+          "oklch(84% 0.010 277)",
+          "oklch(95% 0.010 277)"
+        ]
+      },
+      "ink-day": {
+        "role": "primary",
+        "displayName": "Ink (day)",
+        "canonical": "#2D3142",
+        "tonalRamp": [
+          "oklch(15% 0.023 274)",
+          "oklch(26% 0.028 274)",
+          "oklch(38% 0.028 274)",
+          "oklch(49% 0.022 274)",
+          "oklch(61% 0.017 274)",
+          "oklch(72% 0.011 274)",
+          "oklch(84% 0.008 274)",
+          "oklch(95% 0.008 274)"
+        ]
+      },
+      "ink-night": {
+        "role": "primary",
+        "displayName": "Ink (night)",
+        "canonical": "#EEEBE5",
+        "tonalRamp": [
+          "oklch(15% 0.009 85)",
+          "oklch(26% 0.009 85)",
+          "oklch(38% 0.009 85)",
+          "oklch(49% 0.009 85)",
+          "oklch(61% 0.009 85)",
+          "oklch(72% 0.009 85)",
+          "oklch(84% 0.009 85)",
+          "oklch(95% 0.009 85)"
+        ]
+      },
+      "soft-ink-day": {
+        "role": "neutral",
+        "displayName": "Soft Ink (day)",
+        "canonical": "#5D6170",
+        "tonalRamp": [
+          "oklch(15% 0.011 274)",
+          "oklch(26% 0.015 274)",
+          "oklch(38% 0.020 274)",
+          "oklch(49% 0.024 274)",
+          "oklch(61% 0.020 274)",
+          "oklch(72% 0.016 274)",
+          "oklch(84% 0.011 274)",
+          "oklch(95% 0.007 274)"
+        ]
+      },
+      "soft-ink-night": {
+        "role": "neutral",
+        "displayName": "Soft Ink (night)",
+        "canonical": "#B4B1AB",
+        "tonalRamp": [
+          "oklch(15% 0.009 85)",
+          "oklch(26% 0.009 85)",
+          "oklch(38% 0.009 85)",
+          "oklch(49% 0.009 85)",
+          "oklch(61% 0.009 85)",
+          "oklch(72% 0.009 85)",
+          "oklch(84% 0.009 85)",
+          "oklch(95% 0.009 85)"
+        ]
+      },
+      "rule-day": {
+        "role": "neutral",
+        "displayName": "Rule (day)",
+        "canonical": "#DAD7D0",
+        "tonalRamp": [
+          "oklch(15% 0.003 87)",
+          "oklch(26% 0.003 87)",
+          "oklch(38% 0.003 87)",
+          "oklch(49% 0.004 87)",
+          "oklch(61% 0.006 87)",
+          "oklch(72% 0.008 87)",
+          "oklch(84% 0.009 87)",
+          "oklch(95% 0.009 87)"
+        ]
+      },
+      "rule-night": {
+        "role": "neutral",
+        "displayName": "Rule (night)",
+        "canonical": "#3C3E46",
+        "tonalRamp": [
+          "oklch(15% 0.009 275)",
+          "oklch(26% 0.012 275)",
+          "oklch(38% 0.014 275)",
+          "oklch(49% 0.011 275)",
+          "oklch(61% 0.009 275)",
+          "oklch(72% 0.006 275)",
+          "oklch(84% 0.003 275)",
+          "oklch(95% 0.003 275)"
+        ]
+      },
+      "ground-day": {
+        "role": "neutral",
+        "displayName": "Ground (day)",
+        "canonical": "#F4F3F0",
+        "tonalRamp": [
+          "oklch(15% 0.004 91)",
+          "oklch(26% 0.004 91)",
+          "oklch(38% 0.004 91)",
+          "oklch(49% 0.004 91)",
+          "oklch(61% 0.004 91)",
+          "oklch(72% 0.004 91)",
+          "oklch(84% 0.004 91)",
+          "oklch(95% 0.004 91)"
+        ]
+      },
+      "ground-night": {
+        "role": "neutral",
+        "displayName": "Ground (night)",
+        "canonical": "#141518",
+        "tonalRamp": [
+          "oklch(15% 0.006 271)",
+          "oklch(26% 0.006 271)",
+          "oklch(38% 0.006 271)",
+          "oklch(49% 0.006 271)",
+          "oklch(61% 0.006 271)",
+          "oklch(72% 0.006 271)",
+          "oklch(84% 0.006 271)",
+          "oklch(95% 0.006 271)"
+        ]
+      },
+      "surface-variant-day": {
+        "role": "neutral",
+        "displayName": "Surface Variant (day)",
+        "canonical": "#E9E7E2",
+        "tonalRamp": [
+          "oklch(15% 0.007 89)",
+          "oklch(26% 0.007 89)",
+          "oklch(38% 0.007 89)",
+          "oklch(49% 0.007 89)",
+          "oklch(61% 0.007 89)",
+          "oklch(72% 0.007 89)",
+          "oklch(84% 0.007 89)",
+          "oklch(95% 0.007 89)"
+        ]
+      },
+      "surface-variant-night": {
+        "role": "neutral",
+        "displayName": "Surface Variant (night)",
+        "canonical": "#2A2C32",
+        "tonalRamp": [
+          "oklch(15% 0.009 271)",
+          "oklch(26% 0.011 271)",
+          "oklch(38% 0.010 271)",
+          "oklch(49% 0.008 271)",
+          "oklch(61% 0.006 271)",
+          "oklch(72% 0.004 271)",
+          "oklch(84% 0.003 271)",
+          "oklch(95% 0.003 271)"
+        ]
+      },
+      "outline-day": {
+        "role": "neutral",
+        "displayName": "Outline (day)",
+        "canonical": "#8E909A",
+        "tonalRamp": [
+          "oklch(15% 0.004 277)",
+          "oklch(26% 0.006 277)",
+          "oklch(38% 0.008 277)",
+          "oklch(49% 0.011 277)",
+          "oklch(61% 0.014 277)",
+          "oklch(72% 0.013 277)",
+          "oklch(84% 0.011 277)",
+          "oklch(95% 0.008 277)"
+        ]
+      },
+      "outline-night": {
+        "role": "neutral",
+        "displayName": "Outline (night)",
+        "canonical": "#8A8C94",
+        "tonalRamp": [
+          "oklch(15% 0.003 275)",
+          "oklch(26% 0.005 275)",
+          "oklch(38% 0.007 275)",
+          "oklch(49% 0.009 275)",
+          "oklch(61% 0.011 275)",
+          "oklch(72% 0.011 275)",
+          "oklch(84% 0.008 275)",
+          "oklch(95% 0.006 275)"
+        ]
+      },
+      "error-day": {
+        "role": "neutral",
+        "displayName": "Error (day)",
+        "canonical": "#B3261E",
+        "tonalRamp": [
+          "oklch(15% 0.078 29)",
+          "oklch(26% 0.111 29)",
+          "oklch(38% 0.143 29)",
+          "oklch(49% 0.176 29)",
+          "oklch(61% 0.148 29)",
+          "oklch(72% 0.116 29)",
+          "oklch(84% 0.083 29)",
+          "oklch(95% 0.050 29)"
+        ]
+      },
+      "error-night": {
+        "role": "neutral",
+        "displayName": "Error (night)",
+        "canonical": "#F2B8B5",
+        "tonalRamp": [
+          "oklch(15% 0.017 22)",
+          "oklch(26% 0.017 22)",
+          "oklch(38% 0.018 22)",
+          "oklch(49% 0.031 22)",
+          "oklch(61% 0.043 22)",
+          "oklch(72% 0.055 22)",
+          "oklch(84% 0.068 22)",
+          "oklch(95% 0.055 22)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "chip-label": {
+        "displayName": "Chip Label",
+        "purpose": "The user's words on a single-counter block; 24sp large, 16sp wide, 15sp narrow."
+      },
+      "chip-label-large": {
+        "displayName": "Chip Label (large)",
+        "purpose": "Label on the large chip (>= 240x190dp)."
+      },
+      "band-label": {
+        "displayName": "Band Label",
+        "purpose": "Label in a strip-card band; 14sp in narrow groups."
+      },
+      "colour-code": {
+        "displayName": "Colour Code",
+        "purpose": "Uppercase swatch name printed bottom-left of a tall enough block, like a paint chip's code."
+      },
+      "count-chip": {
+        "displayName": "Chip Count",
+        "purpose": "Count on the single chip strip; 28sp under 200dp wide, 34sp on the narrow chip's block."
+      },
+      "count-chip-large": {
+        "displayName": "Chip Count (large)",
+        "purpose": "Count on the large chip."
+      },
+      "count-band": {
+        "displayName": "Band Count",
+        "purpose": "Count set against its keys in a band; 20sp on the block in narrow groups."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Optional group title in the 40dp row above the bands."
+      },
+      "headline": {
+        "displayName": "App Headline",
+        "purpose": "Companion screen titles (M3 headlineLarge, Bold)."
+      },
+      "title": {
+        "displayName": "App Title",
+        "purpose": "Section titles and button text in the companion app (M3 titleMedium, Bold)."
+      },
+      "body": {
+        "displayName": "App Body",
+        "purpose": "Helper copy in the companion app."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "none",
+        "value": "0ms",
+        "purpose": "No animation between a tap and the number changing; widgets re-render, the app uses Material defaults only."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "single-wide",
+        "value": "height < 100dp",
+        "purpose": "Block moves left (38% under 220dp wide, else 44%), strip runs right."
+      },
+      {
+        "name": "single-narrow",
+        "value": "width < 160dp",
+        "purpose": "Count moves onto the block; keys share the strip."
+      },
+      {
+        "name": "single-large",
+        "value": "width >= 240dp and height >= 190dp",
+        "purpose": "24sp label, 40sp count, 72dp strip."
+      },
+      {
+        "name": "group-narrow",
+        "value": "width < 240dp",
+        "purpose": "Count joins the label on the band block."
+      },
+      {
+        "name": "app-content-max",
+        "value": "560dp",
+        "purpose": "Companion app content column."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Step Keys",
+      "kind": "button",
+      "refersTo": "step-key-plus",
+      "description": "Outlined minus and filled ink plus, 12dp corners, 40dp drawn in a 48dp hit area; minus at zero is faded and inert.",
+      "html": "<div><button class=\"ds-key ds-key-minus\" aria-label=\"Decrease\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 11h14v2H5z\"/></svg></button><button class=\"ds-key ds-key-plus\" aria-label=\"Increase\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z\"/></svg></button><button class=\"ds-key ds-key-minus\" disabled aria-label=\"Decrease (at zero)\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 11h14v2H5z\"/></svg></button></div>",
+      "css": ".ds-key{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin:4px;border-radius:12px;border:none;padding:0;cursor:pointer;transition:transform .08s} .ds-key svg{width:20px;height:20px} .ds-key:active{transform:scale(.94)} .ds-key:focus-visible{outline:2px solid #2D3142;outline-offset:2px} .ds-key-plus{background:#2D3142;color:#FFFFFF} .ds-key-minus{background:transparent;color:#2D3142;box-shadow:inset 0 0 0 1.5px #DAD7D0} .ds-key-minus:disabled{color:#5D6170;box-shadow:inset 0 0 0 1px #DAD7D0;cursor:default}"
+    },
+    {
+      "name": "Single Chip",
+      "kind": "card",
+      "refersTo": "chip-block",
+      "description": "Single-counter widget at standard size: swatch block with label and colour code over a paper strip with count and keys.",
+      "html": "<div class=\"ds-chip\"><div class=\"ds-chip-block\"><span class=\"ds-chip-label\">Glasses of water</span><span class=\"ds-chip-code\">Sea Glass</span></div><div class=\"ds-chip-strip\"><span class=\"ds-chip-count\">3</span><button class=\"ds-key ds-key-minus\" aria-label=\"Decrease\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 11h14v2H5z\"/></svg></button><button class=\"ds-key ds-key-plus\" aria-label=\"Increase\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z\"/></svg></button></div></div>",
+      "css": ".ds-chip{font-family:Roboto,system-ui,sans-serif;width:180px;height:170px;border-radius:24px;overflow:hidden;background:#FFFFFF;display:flex;flex-direction:column} .ds-chip-block{flex:1;background:#46777A;color:#FFFFFF;padding:14px 16px 12px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer} .ds-chip-label{font-size:22px;line-height:26px;font-weight:700} .ds-chip-code{font-size:11px;font-weight:500;text-transform:uppercase} .ds-chip-strip{height:64px;display:flex;align-items:center;padding:0 2px 0 16px;color:#2D3142} .ds-chip-count{flex:1;font-size:32px;font-weight:700} .ds-key{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin:4px;border-radius:12px;border:none;padding:0;cursor:pointer;transition:transform .08s} .ds-key svg{width:20px;height:20px} .ds-key:active{transform:scale(.94)} .ds-key:focus-visible{outline:2px solid #2D3142;outline-offset:2px} .ds-key-plus{background:#2D3142;color:#FFFFFF} .ds-key-minus{background:transparent;color:#2D3142;box-shadow:inset 0 0 0 1.5px #DAD7D0} .ds-key-minus:disabled{color:#5D6170;box-shadow:inset 0 0 0 1px #DAD7D0;cursor:default}"
+    },
+    {
+      "name": "Strip Card",
+      "kind": "card",
+      "refersTo": "strip-card",
+      "description": "Group widget: optional title row over 56dp bands separated by 2dp of paper.",
+      "html": "<div class=\"ds-strip\"><div class=\"ds-strip-title\">Today</div><div class=\"ds-band\"><div class=\"ds-band-block\" style=\"background:#B84A33;color:#FFFFFF\">Pages read</div><span class=\"ds-band-count\">3</span><button class=\"ds-key ds-key-minus\" aria-label=\"Decrease\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 11h14v2H5z\"/></svg></button><button class=\"ds-key ds-key-plus\" aria-label=\"Increase\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z\"/></svg></button></div><div class=\"ds-band\"><div class=\"ds-band-block\" style=\"background:#46777A;color:#FFFFFF\">Minutes of stretching</div><span class=\"ds-band-count\">0</span><button class=\"ds-key ds-key-minus\" aria-label=\"Decrease\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 11h14v2H5z\"/></svg></button><button class=\"ds-key ds-key-plus\" aria-label=\"Increase\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z\"/></svg></button></div><div class=\"ds-band\"><div class=\"ds-band-block\" style=\"background:#F2A03D;color:#2D3142\">Coffees</div><span class=\"ds-band-count\">1</span><button class=\"ds-key ds-key-minus\" aria-label=\"Decrease\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 11h14v2H5z\"/></svg></button><button class=\"ds-key ds-key-plus\" aria-label=\"Increase\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z\"/></svg></button></div></div>",
+      "css": ".ds-strip{font-family:Roboto,system-ui,sans-serif;width:340px;border-radius:24px;overflow:hidden;background:#FFFFFF;color:#2D3142} .ds-strip-title{height:40px;display:flex;align-items:center;padding:0 16px;font-size:14px;font-weight:700} .ds-band{height:56px;display:flex;align-items:center} .ds-band+.ds-band{margin-top:2px} .ds-band-block{width:44%;height:100%;display:flex;align-items:center;padding:0 10px 0 14px;box-sizing:border-box;font-size:15px;line-height:18px;font-weight:700} .ds-band-count{margin-left:auto;padding-right:8px;font-size:24px;font-weight:700} .ds-band .ds-key{width:38px;height:38px;margin:5px} .ds-key{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin:4px;border-radius:12px;border:none;padding:0;cursor:pointer;transition:transform .08s} .ds-key svg{width:20px;height:20px} .ds-key:active{transform:scale(.94)} .ds-key:focus-visible{outline:2px solid #2D3142;outline-offset:2px} .ds-key-plus{background:#2D3142;color:#FFFFFF} .ds-key-minus{background:transparent;color:#2D3142;box-shadow:inset 0 0 0 1.5px #DAD7D0} .ds-key-minus:disabled{color:#5D6170;box-shadow:inset 0 0 0 1px #DAD7D0;cursor:default}"
+    },
+    {
+      "name": "Swatch Picker",
+      "kind": "chip",
+      "refersTo": "swatch-tile",
+      "description": "Nine 52dp swatch tiles at 12dp radius; the selected one gets a 3dp on-surface ring and a check in its on-colour.",
+      "html": "<div class=\"ds-tiles\"><button class=\"ds-tile\" style=\"background:#B84A33\" aria-label=\"Terracotta\"></button><button class=\"ds-tile ds-tile-on\" style=\"background:#46777A\" aria-label=\"Sea Glass\"></button><button class=\"ds-tile\" style=\"background:#F2A03D\" aria-label=\"Marigold\"></button><button class=\"ds-tile\" style=\"background:#4F772D\" aria-label=\"Fern\"></button><button class=\"ds-tile\" style=\"background:#2F6690\" aria-label=\"Harbour\"></button><button class=\"ds-tile\" style=\"background:#7B4B94\" aria-label=\"Plum\"></button><button class=\"ds-tile\" style=\"background:#B54A6E\" aria-label=\"Rosehip\"></button><button class=\"ds-tile\" style=\"background:#E3D5B8\" aria-label=\"Sand\"></button><button class=\"ds-tile\" style=\"background:#2D3142\" aria-label=\"Ink (swatch)\"></button></div>",
+      "css": ".ds-tiles{display:flex;flex-wrap:wrap;gap:10px;max-width:340px} .ds-tile{width:52px;height:52px;border-radius:12px;border:none;cursor:pointer} .ds-tile-on{box-shadow:inset 0 0 0 3px #2D3142} .ds-tile:focus-visible{outline:2px solid #2D3142;outline-offset:2px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Full-width ink Save button in the editor.",
+      "html": "<button class=\"ds-btn-primary\">Save</button>",
+      "css": ".ds-btn-primary{font-family:Roboto,system-ui,sans-serif;width:320px;height:56px;border:none;border-radius:16px;background:#2D3142;color:#FFFFFF;font-size:16px;font-weight:700;cursor:pointer} .ds-btn-primary:hover{background:#3A3F53} .ds-btn-primary:focus-visible{outline:2px solid #2D3142;outline-offset:3px}"
+    },
+    {
+      "name": "Outlined Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Add-counter button: 52dp outline at 16dp radius.",
+      "html": "<button class=\"ds-btn-outline\">+ Add counter</button>",
+      "css": ".ds-btn-outline{font-family:Roboto,system-ui,sans-serif;width:320px;height:52px;border:1px solid #8E909A;border-radius:16px;background:transparent;color:#2D3142;font-size:14px;font-weight:500;cursor:pointer} .ds-btn-outline:hover{background:#E9E7E2} .ds-btn-outline:focus-visible{outline:2px solid #2D3142;outline-offset:3px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "",
+      "description": "Material 3 outlined field on the warm ground.",
+      "html": "<label class=\"ds-field\"><span>What are you counting?</span><input value=\"Glasses of water\"></label>",
+      "css": ".ds-field{font-family:Roboto,system-ui,sans-serif;display:flex;flex-direction:column;gap:4px;width:320px;color:#5D6170;font-size:12px} .ds-field input{height:56px;padding:0 16px;border:1px solid #8E909A;border-radius:4px;background:#F4F3F0;color:#2D3142;font-size:16px} .ds-field input:focus-visible{outline:none;border:2px solid #2D3142}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Paint Sample Card",
+    "overview": "Every counter is a paint chip pulled from a hardware-store rack: a solid, matte block of one named colour carrying the user's own words, and beneath it a clean paper strip where the count is printed next to its − and + keys. The group widget is the strip card, several chips stacked on one sheet with a hairline of paper between them. The companion app is the rack the chips sit in: a warm off-white ground with the same chips shown at true size, never a different visual language.\n\nThe system is flat, matte and print-like. Colour is carried entirely by the nine named swatches; everything else is paper, ink and a single warm rule line. Depth comes from the colour block meeting the paper, not from shadows. Type is Roboto throughout, bold for anything the user reads at a glance, because RemoteViews cannot load custom fonts or apply letter-spacing, and the app matches the widget rather than outdressing it.\n\nDensity is generous at the chip and tight in the group: a 2x2 chip spends about 60% of its height on the colour block, while bands in a strip card are 56dp high so three fit in a 4x2.",
+    "keyCharacteristics": [
+      "Nine named matte swatches, each with a fixed on-colour that clears 4.5:1.",
+      "Paper strip (white by day, deep charcoal by night) in ink #2D3142 / #EEEBE5.",
+      "Roboto Bold labels and counts; an 11sp uppercase colour name printed as the chip's code.",
+      "Outlined rule-coloured − key and filled ink + key, 12dp corners, 48dp hit area.",
+      "No gradients, no shadows, no tonal tints of the swatches."
+    ],
+    "rules": [
+      {
+        "name": "The Named Paint Rule",
+        "body": "Every block colour is one of the nine swatches with its paired on-colour. No tints, no opacity washes, no new colours for a single surface; the only alpha used is 60% on-colour for a placeholder label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Acts Rule",
+        "body": "Ink is the action colour; swatches are identity. A swatch never fills a button, key or control, and ink never fills a counter's block unless the user picked the Ink swatch.",
+        "section": "colors"
+      },
+      {
+        "name": "The User's Voice Rule",
+        "body": "The label is the loudest text on any block. It gets two lines before it ellipsizes, and the count never shrinks below it in weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Tracking Rule",
+        "body": "No letter-spacing anywhere. Widgets cannot apply it, so the app does not either; the uppercase colour code is set at default tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Matte Rule",
+        "body": "No gradients, shadows, glows or translucency. If a surface needs separating, use paper against ground, or a 2dp paper gap.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do take every block colour from the nine swatches and print on it in that swatch's own on-colour.",
+      "Do keep every tappable key at a 48dp hit area, with the drawn key at 40dp (38dp in bands).",
+      "Do let the user's label take two lines before it ellipsizes.",
+      "Do draw the app's previews with the same chip, band and key parts the widget draws, at the same sizes.",
+      "Do use the launcher's widget radius for the outer sheet so the widget belongs on the home screen."
+    ],
+    "donts": [
+      "Don't add shadows, gradients, glows or tinted washes of a swatch.",
+      "Don't use a swatch for controls, or ink for a block the user did not colour Ink.",
+      "Don't introduce custom fonts or letter-spacing; widgets cannot render them and the app must match.",
+      "Don't round blocks or bands individually; the sheet does the clipping.",
+      "Don't draw the keys as circles or as tonal Material buttons; they are 12dp printed keys, outlined − and filled +."
+    ]
+  }
+}

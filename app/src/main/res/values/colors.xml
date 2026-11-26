@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink">#2D3142</color>
+    <color name="rule">#DAD7D0</color>
+    <color name="ground">#F4F3F0</color>
+    <color name="swatch_terracotta">#B84A33</color>
+    <color name="swatch_sea_glass">#46777A</color>
+    <color name="swatch_marigold">#F2A03D</color>
+    <color name="ink_fixed">#2D3142</color>
+    <color name="white_fixed">#FFFFFF</color>
+</resources>

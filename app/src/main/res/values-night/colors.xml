@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#1E1F24</color>
+    <color name="ink">#EEEBE5</color>
+    <color name="rule">#3C3E46</color>
+    <color name="ground">#141518</color>
+</resources>

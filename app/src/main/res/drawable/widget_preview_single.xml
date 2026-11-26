@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp" android:height="180dp" android:viewportWidth="180" android:viewportHeight="180">
+    <!-- paper -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M24,0h132a24,24 0,0 1,24 24v132a24,24 0,0 1,-24 24h-132a24,24 0,0 1,-24 -24v-132a24,24 0,0 1,24 -24z" />
+    <!-- terracotta block -->
+    <path android:fillColor="#B84A33"
+        android:pathData="M24,0h132a24,24 0,0 1,24 24v92h-180v-92a24,24 0,0 1,24 -24z" />
+    <!-- label line -->
+    <path android:fillColor="#FFFFFF" android:pathData="M16,18h96v12h-96z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M16,98h52v6h-52z" />
+    <!-- count -->
+    <path android:fillColor="#2D3142" android:pathData="M16,134h20v28h-20z" />
+    <!-- minus key -->
+    <path android:fillColor="#00000000" android:strokeColor="#DAD7D0" android:strokeWidth="1.5"
+        android:pathData="M90,128h28a10,10 0,0 1,10 10v20a10,10 0,0 1,-10 10h-28a10,10 0,0 1,-10 -10v-20a10,10 0,0 1,10 -10z" />
+    <path android:fillColor="#2D3142" android:pathData="M96,147h16v2h-16z" />
+    <!-- plus key -->
+    <path android:fillColor="#2D3142"
+        android:pathData="M142,128h18a10,10 0,0 1,10 10v20a10,10 0,0 1,-10 10h-18a10,10 0,0 1,-10 -10v-20a10,10 0,0 1,10 -10z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M143,147h16v2h-16zM150,140h2v16h-2z" />
+</vector>
