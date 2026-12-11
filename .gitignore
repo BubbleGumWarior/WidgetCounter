@@ -13,3 +13,4 @@ keystore.properties
 .impeccable/mocks/
 .impeccable/questions/
 .impeccable/review/
+/dist/
